@@ -1,10 +1,10 @@
 # 幕间 SceneTalk
 
-[开始长片练习](https://gysen.github.io/scenetalk-demo/) · [试学 80 秒短片](https://gysen.github.io/scenetalk-demo/?short)
+[开始长片练习](https://gysen.github.io/scenetalk-demo/?long) · [试学 80 秒短片](https://gysen.github.io/scenetalk-demo/?short)
 
 听完一组对白，选择最符合情境的中文意思。答错会从这组对白的开头重放，再次作答。默认答对后接着播放。可按空格暂停，按 R 重听，按 1、2、3 选择答案。
 
-此仓库保存 GitHub Pages 的静态发布文件。导入的本地视频只在浏览器播放。练习记录在刷新后清空。译文和干扰项可能有误，仅供学习参考。
+此仓库保存 GitHub Pages 的静态发布文件。导入的本地视频只在浏览器播放。浏览器允许本地存储时会自动保存练习进度，刷新后可继续播放。译文和干扰项可能有误，仅供学习参考。
 
 ## 影片与字幕
 
